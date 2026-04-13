@@ -1,0 +1,105 @@
+body,td,th {
+	font-family: Trebuchet MS, Tahoma, arial;
+	font-size: 11px;
+	color: #000000;
+}
+body {
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	background-color: #CCCCCC;
+}
+a{
+	color:6600f1;
+}
+a:hover{
+	color:#CC0000;
+}
+#tb_principal{
+	width: 600px;
+	padding-top: 20px;
+}
+.red{
+color:#FF0000;
+}
+#tb_p{
+	border: 1px solid #999999;
+	background-color: #FFFFFF;
+}
+.style1 {
+	font-size: 15px;
+	font-weight: bold;
+	color: #CC0000;
+
+}
+#linha{
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #CC0000;
+
+}
+#linha_preta{
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+
+}
+.style2 {
+	font-size: 15px;
+	font-weight: bold;
+	color: #000000;
+
+}
+.menu a{
+	padding:5px;
+	background-color:#E2E2E2;
+	border:solid 1px #666666;
+	text-decoration:none;
+	color:#000000;
+}
+
+.menu a:hover{
+	padding:5px;
+	background-color:#c61963;
+	border:solid 1px #666666;
+	text-decoration:none;
+	color:#FFFFFF;
+}
+select, input, textarea{
+	font-size: 14px;
+}
+.aviso-amarelo{
+	background-color:#FFFFCC;
+	padding:5px;
+	width:380px;
+	border:solid 1px #CCCCCC;
+	margin-top:10px;
+}
+.style3 {
+	  	font-size: 13px;
+  	color: #003366;
+  	font-weight: bold;
+}
+
+.input100{width: 100%;}
+
+input[type=number]{
+	width:293px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+
+select
+{
+	height: 26px ;
+}
+select[name=qtd_parcelas]
+{
+	width: 293px;
+}
